@@ -11,5 +11,6 @@ Notre objectif est de faciliter la vie de ces personnes, en leur proposant une a
 ### Nicolas HALL
 
 ### Célian PITHON
-"Originaire d'Angers j'ai commencé mes études supérieures par un DUT Informatique à l'IUT de Nantes. Celui-ci m'a donné d'excellentes bases dans un tas de domaines, et notamment en programmation. J'ai pu expérimenter la programmation mobile lors de ma deuxième année grâce à un cours dédié et quelques petits projets personnels. J'ai ensuite integré Polytech Tours en 3e année, où j'ai pu approfondir toutes mes connaissances. En parallèle de ces études, je me suis lancé dans l'entrepreunariat avec 5 amis. Notre objectif est de révolutionner la manière de débattre sur les réseaux sociaux par la création d'une application mobile 100% dédiée au débat." 
+"Originaire d'Angers j'ai commencé mes études supérieures par un DUT Informatique à l'IUT de Nantes. Celui-ci m'a donné d'excellentes bases dans un tas de domaines, et notamment en programmation. J'ai pu expérimenter la programmation mobile lors de ma deuxième année grâce à un cours dédié et quelques petits projets personnels. J'ai ensuite integré Polytech Tours en 3e année, où j'ai pu approfondir toutes mes connaissances. En parallèle de ces études, je me suis lancé dans l'entrepreunariat avec 5 amis. Notre objectif est de révolutionner la manière de débattre sur les réseaux sociaux par la création d'une application mobile 100% dédiée au débat.
+Mon rôle dans ce projet sera essentiellement basé sur la réalisation de l'application" 
 
