@@ -11,9 +11,9 @@ Notre objectif est de faciliter la vie de ces personnes, en leur proposant une a
 ## Membres du projet
 
 ### Nicolas HALL
-Il était une fois un breton vivant à Brest, passionné d'informatique et d'électronique il fit un DUT GEII (Génie électrique et informatique industriel)  à Rennes.
+Il était une fois un breton vivant à Brest, étant passionné d'informatique et d'électronique j'ai fait un DUT GEII (Génie électrique et informatique industriel)  à Rennes.
 
-Qui lui a permis d'avoir des bases solides dans les domaines de la programmation, système embarqué, électroniques etc. Par la suite je suis rentré en 1er année du cycle ingénieur à L'ENIB (Ecole nationale d'ingénieurs de Brest), qui m'a permis d'améliorer mes connaissances et de me spécialiser.
+Ce qui m'a permis d'avoir des bases solides dans les domaines de la programmation, système embarqué, électroniques etc. Par la suite je suis rentré en 1er année du cycle ingénieur à L'ENIB (Ecole nationale d'ingénieurs de Brest), qui m'a permis d'améliorer mes connaissances et de me spécialiser.
 
 Lors de m'a 2nd année du cycle ingénieur j'ai dû réaliser une application mobile avec pour objectif d'utiliser les fonctionnalités/capteurs de l'appareil. Le but de l'application était de récupérer via des API les informations des cinémas français puis avec la localisation GPS de l'utilisateur lui montrer les cinémas les plus proches et ouverts ainsi que les films disponibles. Par la suite tous les contacts de l'utilisateur étaient reliés à l'application, puis il pouvait envoyer un sms automatique à la personne de son choix pour lui proposer d'aller voir le film. 
 
