@@ -1,4 +1,6 @@
-# Bienvenue dans le Wiki du projet : TimeTravel, _Toute l'histoire dans votre poche_
+<img src="https://user-images.githubusercontent.com/143906787/271636904-1ed1f2cc-be94-4e66-ab2d-57ca224339ac.png">
+
+# TimeTravel, _Toute l'histoire dans votre poche_
 
 Avec l’évolution des coûts et la montée en puissance des sites d’e-tourisme, il est de plus en plus facile de planifier ses vacances sans passer par un guide touristique ou une agence de voyage.
 
