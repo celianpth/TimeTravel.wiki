@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/143906787/271636904-1ed1f2cc-be94-4e66-ab2d-57ca224339ac.png">
+<img src="https://user-images.githubusercontent.com/143906787/271638228-14ca6488-6e71-497c-8ce4-6b1bd0375e64.png">
 
 # TimeTravel, _Toute l'histoire dans votre poche_
 
