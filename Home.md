@@ -8,6 +8,14 @@ Pour l’instant, lorsqu’un touriste se balade dans une ville qu’il ne conna
 
 Notre objectif est de faciliter la vie de ces personnes, en leur proposant une application interactive qui leur fournira toutes les informations relatives à leurs visites. Ils auraient aussi la liberté de faire le circuit qui leur plaît afin de visiter une ville de la meilleure façon possible.
 
+## Nom du studio : "ExploreTour Tech"
+
+ Dans un monde de plus en plus connecté, où les voyageurs recherchent autonomie et découverte, deux étudiants passionnés par le tourisme et la technologie décidèrent de créer ExploreTour Tech. Leur objectif était simple : rendre la planification et la découverte des destinations touristiques plus accessibles que jamais.
+
+Guidés par leur propre expérience de voyageurs, ils savaient que le processus de recherche pouvait être fastidieux et décourageant pour de nombreux voyageurs. Ils rêvaient de simplifier cette expérience et de donner aux explorateurs la liberté de découvrir une ville à leur rythme, sans se perdre dans un océan d'informations dispersées sur Internet.
+
+C'est ainsi qu'est né ExploreTour Tech, un studio de développement d'applications mobiles dédié à la création d'outils interactifs pour les voyageurs curieux. Leur première application, conçue pour les amoureux du tourisme, fournissait des informations détaillées sur les lieux d'intérêt, permettant aux voyageurs de créer leur propre circuit personnalisé.
+
 ## Membres du projet
 
 ### Nicolas HALL
