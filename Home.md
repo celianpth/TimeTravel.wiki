@@ -1,12 +1,13 @@
 <img src="https://user-images.githubusercontent.com/143906787/271638228-14ca6488-6e71-497c-8ce4-6b1bd0375e64.png">
 
 # TimeTravel, _Toute l'histoire dans votre poche_
-1.[Nom du studio : "TheBreizhDevelopers"](https://github.com/celianpth/TimeTravel/wiki#nom-du-studio--thebreizhdevelopers)
+1.[Description de TimeTravel](https://github.com/celianpth/TimeTravel/wiki#nom-du-studio--thebreizhdevelopers)
 
 2.[Nom du studio : "TheBreizhDevelopers"](https://github.com/celianpth/TimeTravel/wiki#nom-du-studio--thebreizhdevelopers)
 
 3.[Membres du Projet](https://github.com/celianpth/TimeTravel/wiki#membres-du-projet)
 
+## Description de TimeTravel
 Avec l’évolution des coûts et la montée en puissance des sites d’e-tourisme, il est de plus en plus facile de planifier ses vacances sans passer par un guide touristique ou une agence de voyage.
 
 Pour l’instant, lorsqu’un touriste se balade dans une ville qu’il ne connaît pas, il doit se renseigner par soi-même à base de recherches internet pour obtenir des informations sur les bâtiments qu’il observe. De plus, il est parfois difficile de connaître forcément le nom des bâtiments qui se trouvent sur son chemin.
