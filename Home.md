@@ -1,5 +1,7 @@
 <img src="https://user-images.githubusercontent.com/143906787/271638228-14ca6488-6e71-497c-8ce4-6b1bd0375e64.png">
-
+1.# TimeTravel, _Toute l'histoire dans votre poche_
+2.# Nom du studio : "TheBreizhDevelopers"
+3.# Membres du projet
 # TimeTravel, _Toute l'histoire dans votre poche_
 
 Avec l’évolution des coûts et la montée en puissance des sites d’e-tourisme, il est de plus en plus facile de planifier ses vacances sans passer par un guide touristique ou une agence de voyage.
