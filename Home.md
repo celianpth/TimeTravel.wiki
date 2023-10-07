@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/143906787/271638228-14ca6488-6e71-497c-8ce4-6b1bd0375e64.png">
+<img src="https://user-images.githubusercontent.com/143906787/273351956-2f3ca882-c375-48ba-9e39-10cebb44b9d1.JPG">
 
 # TimeTravel, _Toute l'histoire dans votre poche_
 1.[Description de TimeTravel](https://github.com/celianpth/TimeTravel/wiki#description-de-timetravel)
@@ -25,8 +25,11 @@ C'est ainsi qu'est né TheBreizhDevelopers, un studio de développement d'applic
 ## Utilisateur visée
 Nous visons tout type d'utilisateur dès lors qu'ils ont un intérêt pour l'histoire.
 
-1-er personae
+### 1-er personae
+<img src="https://user-images.githubusercontent.com/143906787/273351974-b3ff702c-02a6-48be-a267-b5bdf2f66c76.JPG">
 
+### 2-ième personae
+<img src="https://user-images.githubusercontent.com/143906787/273351998-490af909-49cb-4662-9abf-18a48c79e589.JPG">
 ## Membres du projet
 
 ### Nicolas HALL
