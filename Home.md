@@ -33,7 +33,7 @@ Nous visons tout type d'utilisateur dès lors qu'ils ont un intérêt pour l'his
 
 ## Compétiteurs
 
-[Geocaching] (https://www.geocaching.com/play)
+[Geocaching](https://www.geocaching.com/play)
 
 Similaire à notre projet mais n'a aucune gestion social, sur l'échange des différentes chasse au trésors  faites avec ses amis et ne raconte pas l'histoire des monuments 
 
