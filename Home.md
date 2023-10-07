@@ -22,6 +22,11 @@ Guidés par leur propre expérience de voyageurs, ils savaient que le processus 
 
 C'est ainsi qu'est né TheBreizhDevelopers, un studio de développement d'applications mobiles dédié à la création d'outils interactifs pour les voyageurs curieux. Leur première application, conçue pour les amoureux du tourisme, fournissait des informations détaillées sur les lieux d'intérêt, permettant aux voyageurs de créer leur propre circuit personnalisé.
 
+## Utilisateur visée
+Nous visons tout type d'utilisateur dès lors qu'ils ont un intérêt pour l'histoire.
+
+1-er personae
+
 ## Membres du projet
 
 ### Nicolas HALL
