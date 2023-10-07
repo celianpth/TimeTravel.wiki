@@ -30,6 +30,7 @@ Nous visons tout type d'utilisateur dès lors qu'ils ont un intérêt pour l'his
 
 ### 2-ième personae
 <img src="https://user-images.githubusercontent.com/143906787/273351998-490af909-49cb-4662-9abf-18a48c79e589.JPG">
+
 ## Membres du projet
 
 ### Nicolas HALL
