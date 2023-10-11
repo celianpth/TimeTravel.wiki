@@ -35,7 +35,15 @@ Nous visons tout type d'utilisateur dès lors qu'ils ont un intérêt pour l'his
 
 [Geocaching](https://www.geocaching.com/play)
 
-Similaire à notre projet mais n'a aucune gestion social, sur l'échange des différentes chasse au trésors  faites avec ses amis et ne raconte pas l'histoire des monuments 
+Similaire à notre projet mais n'a aucune gestion social, sur l'échange des différentes chasse au trésors  faites avec ses amis et ne raconte pas l'histoire des monuments
+
+[Henoo](https://henoo.fr/)
+
+Application qui permet de trouver en quelques secondes les lieux et activités proches de nous. Similaire dans l'ensemble, mais l'application ne propose pas d'intéraction (sou forme de quizz par exemple)
+
+[Monument Tracker](https://monument-tracker-world-guide.fr.aptoide.com/app)
+
+Monument Tracker est une application qui permet aux utilisateurs d'en apprendre davantage sur les monuments qui les entoure lors de visites touristiques dans une ville. Cette application est dans le principe la même idée que la notre. Elle propose aussi des quizz et des activités intractives ludiques. Pour nous démarquer, nous voulons mettre l'accent sur les informations recoltées sur le monument en question, ainsi que le partage avec ses amis.
 
 ## Membres du projet
 
