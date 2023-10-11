@@ -35,15 +35,21 @@ Nous visons tout type d'utilisateur dès lors qu'ils ont un intérêt pour l'his
 
 [Geocaching](https://www.geocaching.com/play)
 
-Similaire à notre projet mais n'a aucune gestion social, sur l'échange des différentes chasse au trésors  faites avec ses amis et ne raconte pas l'histoire des monuments
+Similaire à notre projet mais n'a aucune gestion social, sur l'échange des différentes chasse au trésors  faites avec ses amis et ne raconte pas l'histoire des monuments.
+Point fort : Très bonne application pour se déplacer et visiter une ville
+Point faible : Ne permet pas l'échange avec ses ami, ni la découverte d'informations sur les monuments que l'on croise
 
 [Henoo](https://henoo.fr/)
 
-Application qui permet de trouver en quelques secondes les lieux et activités proches de nous. Similaire dans l'ensemble, mais l'application ne propose pas d'intéraction (sou forme de quizz par exemple)
+Application qui permet de trouver en quelques secondes les lieux et activités proches de nous. Similaire dans l'ensemble, mais l'application ne propose pas d'intéraction (sous forme de quizz par exemple)
+Point fort : Donne de bonnes informations quant aux monuments qui se trouvent autour de nous
+Point faible : Application peu intéractive
 
 [Monument Tracker](https://monument-tracker-world-guide.fr.aptoide.com/app)
 
 Monument Tracker est une application qui permet aux utilisateurs d'en apprendre davantage sur les monuments qui les entoure lors de visites touristiques dans une ville. Cette application est dans le principe la même idée que la notre. Elle propose aussi des quizz et des activités intractives ludiques. Pour nous démarquer, nous voulons mettre l'accent sur les informations recoltées sur le monument en question, ainsi que le partage avec ses amis.
+Point fort : Permet de consulter les monuments qui se trouvent autour de nous, et ainsi créer son iténéraire
+Point faible : Les informations ne sont pas très poussées
 
 ## Valeur ajoutée
 
