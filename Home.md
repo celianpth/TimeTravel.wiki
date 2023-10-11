@@ -45,6 +45,10 @@ Application qui permet de trouver en quelques secondes les lieux et activités p
 
 Monument Tracker est une application qui permet aux utilisateurs d'en apprendre davantage sur les monuments qui les entoure lors de visites touristiques dans une ville. Cette application est dans le principe la même idée que la notre. Elle propose aussi des quizz et des activités intractives ludiques. Pour nous démarquer, nous voulons mettre l'accent sur les informations recoltées sur le monument en question, ainsi que le partage avec ses amis.
 
+## Valeur ajoutée
+
+Notre principal objectif est de simplifier la vie de nos utilisateurs, en répondant à leur besoins. Aujourd'hui la majorité des touristes planifient leurs voyage à l'avance, en faisant des recherches sur internet avant ou après être passé devant un monument. Nous souhaitons leur faciliter la vie en leur proposant un guide de poche, qui contiendra tout ce dont ils ont besoins. Ainsi, plus besoin de faire ses recherches sur internet, plus besoin de faire appel à un guide touristique, et finalement, plus besoin de se prendre la tête. Nos quizz intéractifs permettront aux utilisateurs d'en apprendre davantage tout en s'amusant. Nous souhaitons mettre en place un vrai système de suivi de ses amis, afin de pouvoir partager ses expériences avec ses proches, tout cela le plus simplement possible.
+
 ## Membres du projet
 
 ### Nicolas HALL
