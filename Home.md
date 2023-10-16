@@ -5,7 +5,9 @@
 
 2.[Nom du studio : "TheBreizhDevelopers"](https://github.com/celianpth/TimeTravel/wiki#nom-du-studio--thebreizhdevelopers)
 
-3.[Membres du Projet](https://github.com/celianpth/TimeTravel/wiki#membres-du-projet)
+3.[Utilisateur visée](https://github.com/celianpth/TimeTravel/wiki#utilisateur-visée) 
+
+4.[Membres du Projet](https://github.com/celianpth/TimeTravel/wiki#membres-du-projet)
 
 ## Description de TimeTravel
 Avec l’évolution des coûts et la montée en puissance des sites d’e-tourisme, il est de plus en plus facile de planifier ses vacances sans passer par un guide touristique ou une agence de voyage.
