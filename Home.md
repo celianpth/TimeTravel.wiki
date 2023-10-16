@@ -85,6 +85,8 @@ Mon rôle dans ce projet sera essentiellement basé sur la réalisation de l'app
 
 ### User Flow
 
+<img src="https://user-images.githubusercontent.com/143906787/275377819-21c20883-bb75-46b3-8903-d67b20768225.png"> 
+
 ### Happy path
 
 ## Croquis
