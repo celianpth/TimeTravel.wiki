@@ -7,7 +7,11 @@
 
 3.[Utilisateur visée](https://github.com/celianpth/TimeTravel/wiki#utilisateur-visée) 
 
-4.[Membres du Projet](https://github.com/celianpth/TimeTravel/wiki#membres-du-projet)
+4.[Compétteurs](https://github.com/celianpth/TimeTravel/wiki#comp%C3%A9titeurs)
+
+5.[Valeur ajoutée](https://github.com/celianpth/TimeTravel/wiki#valeur-ajout%C3%A9e)
+
+6.[Membres du Projet](https://github.com/celianpth/TimeTravel/wiki#membres-du-projet)
 
 ## Description de TimeTravel
 Avec l’évolution des coûts et la montée en puissance des sites d’e-tourisme, il est de plus en plus facile de planifier ses vacances sans passer par un guide touristique ou une agence de voyage.
