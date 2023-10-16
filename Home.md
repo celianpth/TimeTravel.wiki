@@ -17,7 +17,7 @@
 
 6.[Croquis](https://github.com/celianpth/TimeTravel/wiki#croquis)
 
-6.[Wireframe](https://www.figma.com/proto/qOs4u6MapYwNECj1lcgaJB/TIme_Travel?type=design&node-id=3-338&t=DNeQNqmpALkYAA9n-0&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=3%3A157)
+6.[Wireframe](https://github.com/celianpth/TimeTravel/wiki#wireframe)
 
 ## Description de TimeTravel
 Avec l’évolution des coûts et la montée en puissance des sites d’e-tourisme, il est de plus en plus facile de planifier ses vacances sans passer par un guide touristique ou une agence de voyage.
@@ -91,3 +91,4 @@ Mon rôle dans ce projet sera essentiellement basé sur la réalisation de l'app
 
 ## Wireframe
 
+[Wireframe](https://www.figma.com/proto/qOs4u6MapYwNECj1lcgaJB/TIme_Travel?type=design&node-id=3-338&t=DNeQNqmpALkYAA9n-0&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=3%3A157)
