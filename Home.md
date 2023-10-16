@@ -88,6 +88,9 @@ Mon rôle dans ce projet sera essentiellement basé sur la réalisation de l'app
 ### Happy path
 
 ## Croquis
+<img src="https://user-images.githubusercontent.com/143906787/275373855-bef461a2-8eb7-4fd7-a6b6-b9b69fb5d4f0.JPG"> <img src="https://user-images.githubusercontent.com/143906787/275373819-29f522e4-12aa-47d1-9720-83aead57fc12.JPG">
+
+<img src="https://user-images.githubusercontent.com/143906787/275373884-09d0b842-99f0-4443-9daf-0271dac11e9a.JPG "> <img src="https://user-images.githubusercontent.com/143906787/275373787-ecccf599-f0e1-42a4-8931-6da05556e0fa.JPG">
 
 ## Wireframe
 
