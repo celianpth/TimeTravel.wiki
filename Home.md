@@ -89,6 +89,8 @@ Mon rôle dans ce projet sera essentiellement basé sur la réalisation de l'app
 
 ### Happy path
 
+<img src="https://user-images.githubusercontent.com/143906787/277219082-68bf2ba4-0c49-4e57-b354-1f79aa6088f9.png"> 
+
 ## Croquis
 <img src="https://user-images.githubusercontent.com/143906787/275374966-d2ca0668-016a-4c68-b91c-20daf3ea9d14.png"> 
 
