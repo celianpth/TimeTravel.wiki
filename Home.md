@@ -99,3 +99,5 @@ Mon rôle dans ce projet sera essentiellement basé sur la réalisation de l'app
 ## Wireframe
 
 [Wireframe lien figma](https://www.figma.com/proto/qOs4u6MapYwNECj1lcgaJB/TIme_Travel?type=design&node-id=3-338&t=DNeQNqmpALkYAA9n-0&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=3%3A157)
+
+Guide d'utilisation : Aller dans options puis fit to screen
