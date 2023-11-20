@@ -7,4 +7,5 @@
 
 ## Évolution du concept d’application
 
-##Fonctionnalité
+
+## Fonctionnalité
