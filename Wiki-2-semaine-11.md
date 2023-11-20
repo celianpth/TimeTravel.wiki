@@ -11,7 +11,7 @@
 Il est plus avisé de laisser les utilisateurs importer leurs propres photos plutôt que d'utiliser la caméra dans la barre de menu, surtout pour les personnes âgées qui préfèrent utiliser une application qu'elles connaissent déjà. Il suffira simplement d'importer les photos.
 
 ## Fonctionnalité / Journal de conception
-**Fonctionnalités déjà développées ou entamées : **
+**Fonctionnalités déjà développées ou entamées :**
 - Interface de connexion, fonctionnel et lié à la base de données
 - Interface d'inscription fonctionnel et lié à la base de données
 - Interface permettant à l'utilisateur de voir sa position, et de se déplacer à l'aide d'une map intéractive.
@@ -21,6 +21,7 @@ Il est plus avisé de laisser les utilisateurs importer leurs propres photos plu
 - Possibilité de noter un monument à l'aide d'une jauge de 1 à 5 étoiles
 - Interface messages/notifications où l'on peut voir toutes nos conversations avec nos amis. Cette page est statique pour le moment, c'est à dire que les données qui y sont ne sont pas encore chargées par la base de données
 - Interface de messages privés avec un autre utilisateur. Cette page est aussi statique pour le moment 
+
 **Fonctionnalités à ajouter :**
 - Demander l'autorisation à l'utilisateur d'utiliser sa position 
 - Charger dynamiquement à l'aide d'une API et d'une localisation tous les monuments aux alentours 
