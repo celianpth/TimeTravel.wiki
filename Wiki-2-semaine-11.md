@@ -3,4 +3,8 @@
 # TimeTravel, _Toute l'histoire dans votre poche_ Wiki 2 semaine 11
 1.[Évolution du concept d’application](https://github.com/celianpth/TimeTravel/wiki/Wiki-2-semaine-11#%C3%A9volution-du-concept-dapplication)
 
+2.[Fonctionnalité](https://github.com/celianpth/TimeTravel/wiki/Wiki-2-semaine-11#Fonctionnalit%C3%A9)
+
 ## Évolution du concept d’application
+
+##Fonctionnalité
