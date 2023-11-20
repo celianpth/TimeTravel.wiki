@@ -10,4 +10,5 @@
 1 er changement : 
 Il est plus avisé de laisser les utilisateurs importer leurs propres photos plutôt que d'utiliser la caméra dans la barre de menu, surtout pour les personnes âgées qui préfèrent utiliser une application qu'elles connaissent déjà. Il suffira simplement d'importer les photos.
 
-## Fonctionnalité
+## Fonctionnalité / Journal de conception
+
