@@ -10,6 +10,9 @@
 1 er changement : 
 Il est plus avisé de laisser les utilisateurs importer leurs propres photos plutôt que d'utiliser la caméra dans la barre de menu, surtout pour les personnes âgées qui préfèrent utiliser une application qu'elles connaissent déjà. Il suffira simplement d'importer les photos.
 
+2ieme changement :
+Mise en place d'un system de connexion/inscription car lors de la création de wireframe nous n'avions pas pensé à réaliser ces deux pages qui sont un éléments central de l'application car elle permet de donner un nom/pseudo à l'utilisateur pour qu'il puisse discuter avec ces amis sur l'application ainsi que uploader des informations (images, audio, texte, etc) supplémentaires sur les monuments.
+
 ## Fonctionnalité / Journal de conception
 **Fonctionnalités déjà développées ou entamées :**
 - Interface de connexion, fonctionnel et lié à la base de données
