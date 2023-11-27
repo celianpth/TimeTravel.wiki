@@ -10,7 +10,7 @@
 1.Changement : 
 Il est plus avisé de laisser les utilisateurs importer leurs propres photos plutôt que d'utiliser la caméra dans la barre de menu, surtout pour les personnes âgées tels que Jean Rossignole qui préfèrera utiliser une application qu'il connait déjà. Il suffira simplement d'importer les photos dans la page monument.
 
-<img src="https://user-images.githubusercontent.com/143906787/285702967-6109f9c1-d9e4-4b37-b609-f81349b8273e.png">
+<img src="https://user-images.githubusercontent.com/143906787/285706293-6dbeac90-0f15-4e27-acb2-623339f48aed.png?">
 
 2.Changement :
 Mise en place d'un system de connexion/inscription car lors de la création de wireframe nous n'avions pas pensé à réaliser ces deux pages qui sont un élément central de l'application car elle permet de donner un nom/pseudo à l'utilisateur pour qu'il puisse discuter avec ses amis sur l'application ainsi qu'uploader des informations (images, audio, texte, etc) supplémentaires sur les monuments.
