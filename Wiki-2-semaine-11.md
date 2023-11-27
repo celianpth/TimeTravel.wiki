@@ -15,7 +15,7 @@ Il est plus avisé de laisser les utilisateurs importer leurs propres photos plu
 2.Changement :
 Mise en place d'un system de connexion/inscription car lors de la création de wireframe nous n'avions pas pensé à réaliser ces deux pages qui sont un élément central de l'application car elle permet de donner un nom/pseudo à l'utilisateur pour qu'il puisse discuter avec ses amis sur l'application ainsi qu'uploader des informations (images, audio, texte, etc) supplémentaires sur les monuments.
 
-<img src="https://user-images.githubusercontent.com/143906787/285704361-7211c55f-a727-45a7-af88-c6c03e453062.jpg">
+<img src="https://user-images.githubusercontent.com/143906787/285705040-aec4a865-0e9d-44b2-ae6b-fc6deb8f1639.jpg?">
 
 3.Changement :
 
