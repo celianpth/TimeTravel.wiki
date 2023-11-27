@@ -8,7 +8,7 @@
 ## Évolution du concept d’application
 
 1.Changement : 
-Il est plus avisé de laisser les utilisateurs importer leurs propres photos plutôt que d'utiliser la caméra dans la barre de menu, surtout pour les personnes âgées tels que Jean Rossignole qui préfèrera utiliser une application qu'ils/elles connaissent déjà. Il suffira simplement d'importer les photos.
+Il est plus avisé de laisser les utilisateurs importer leurs propres photos plutôt que d'utiliser la caméra dans la barre de menu, surtout pour les personnes âgées tels que Jean Rossignole qui préfèrera utiliser une application qu'il connait déjà. Il suffira simplement d'importer les photos dans la page monument.
 
 <img src="https://user-images.githubusercontent.com/143906787/285702967-6109f9c1-d9e4-4b37-b609-f81349b8273e.png">
 
