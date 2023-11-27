@@ -8,16 +8,19 @@
 ## Évolution du concept d’application
 
 1.Changement : 
+
 Il est plus judicieux de permettre aux utilisateurs d'importer leurs propres photos plutôt que d'inclure une fonctionnalité de prise de photos dans la barre de menu. C'est particulièrement vrai pour des utilisateurs comme Jean Rossignol, qui préfèrent utiliser une application avec laquelle ils sont déjà familiers. Il suffira de rendre l'importation de photos plus accessible, directement depuis la page dédiée aux monuments.
 
 <img src="https://user-images.githubusercontent.com/143906787/285706293-6dbeac90-0f15-4e27-acb2-623339f48aed.png?">
 
 2.Changement :
+
 La mise en place d'un système de connexion/inscription s'avère indispensable car lors de la création de wireframe nous n'avions pas pensé à réaliser ces deux pages. Ces pages revêtent un rôle central au sein de l'application en offrant à l'utilisateur une expérience plus conviviale. Elles permettent non seulement de définir un nom ou un pseudonyme, facilitant ainsi les échanges avec ses amis au sein de l'application, mais aussi de téléverser des informations supplémentaires sur les monuments de manière plus conviviale, incluant des images, des fichiers audio, du texte, et bien plus encore.
 
 <img src="https://user-images.githubusercontent.com/143906787/285705040-aec4a865-0e9d-44b2-ae6b-fc6deb8f1639.jpg?">
 
 3.Changement : 
+
 Lors de l'élaboration des wireframes, nous avons initialement opté pour l'utilisation de Google Maps. Toutefois, afin de garantir le respect des droits d'auteur, nous avons décidé de migrer vers OpenStreetMap pour intégrer des cartes dans notre interface. Cette transition s'aligne parfaitement avec notre engagement envers l'accessibilité, notamment pour les utilisateurs plus âgés, car OpenStreetMap offre une interface conviviale et une expérience de navigation plus intuitive, favorisant ainsi une utilisation aisée par les personnes âgées. En choisissant OpenStreetMap, nous plaçons le confort et la facilité d'utilisation au cœur de notre conception pour offrir une expérience positive à toutes les générations d'utilisateurs.
 
 ## Fonctionnalité / Journal de conception
