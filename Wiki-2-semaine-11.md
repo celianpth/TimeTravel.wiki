@@ -7,10 +7,12 @@
 
 ## Évolution du concept d’application
 
-1 er changement : 
+1.Changement : 
 Il est plus avisé de laisser les utilisateurs importer leurs propres photos plutôt que d'utiliser la caméra dans la barre de menu, surtout pour les personnes âgées qui préfèrent utiliser une application qu'elles connaissent déjà. Il suffira simplement d'importer les photos.
 
-2ieme changement :
+<img src="[![image](https://github.com/celianpth/TimeTravel/assets/143906787/b7e38264-ee38-4bb8-bee0-bd238c40978a)](https://private-user-images.githubusercontent.com/143906787/285702967-6109f9c1-d9e4-4b37-b609-f81349b8273e.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTEiLCJleHAiOjE3MDEwNTE0OTEsIm5iZiI6MTcwMTA1MTE5MSwicGF0aCI6Ii8xNDM5MDY3ODcvMjg1NzAyOTY3LTYxMDlmOWMxLWQ5ZTQtNGIzNy1iNjA5LWY4MTM0OWI4MjczZS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBSVdOSllBWDRDU1ZFSDUzQSUyRjIwMjMxMTI3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDIzMTEyN1QwMjEzMTFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT02NmMxYzlhOWNkN2U3NTI0ZmU4ZDA2OTQyNDZmMjM2YTZiNmM1OGNjYWQyODI5ODFmMWM5MTM3MGUwNzE3ZDRmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.XDnlYVMkm2iMl4iwRPimudGJpkYyr51F7lkTM7fR41M)">
+
+2.Changement :
 Mise en place d'un system de connexion/inscription car lors de la création de wireframe nous n'avions pas pensé à réaliser ces deux pages qui sont un élément central de l'application car elle permet de donner un nom/pseudo à l'utilisateur pour qu'il puisse discuter avec ses amis sur l'application ainsi qu'uploader des informations (images, audio, texte, etc) supplémentaires sur les monuments.
 
 ## Fonctionnalité / Journal de conception
