@@ -44,3 +44,7 @@ Lors de l'élaboration des wireframes, nous avons initialement opté pour l'util
 - Interface de quizz 
 - Charger dynamiquement les discussions et messages privés avec les autres utilisateurs avec la base de données
 - Interface permettant d'ajouter un ami 
+
+## Utilisation
+
+Pour l'affichage de la map il faut autoriser dans l'émulateur l'accès à la localisation.
