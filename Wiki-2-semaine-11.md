@@ -5,6 +5,8 @@
 
 2.[Fonctionnalité](https://github.com/celianpth/TimeTravel/wiki/Wiki-2-semaine-11#fonctionnalit%C3%A9)
 
+3.[Utilisation](https://github.com/celianpth/TimeTravel/wiki/Wiki-2-semaine-11#utilisation)
+
 ## Évolution du concept d’application
 
 1.Changement : 
