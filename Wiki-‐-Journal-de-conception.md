@@ -21,13 +21,13 @@ Il est plus judicieux de permettre aux utilisateurs d'importer leurs propres pho
 
 La mise en place d'un système de connexion/inscription s'avère indispensable car lors de la création de wireframe nous n'avions pas pensé à réaliser ces deux pages. Ces pages revêtent un rôle central au sein de l'application en offrant à l'utilisateur une expérience plus conviviale. Elles permettent non seulement de définir un nom ou un pseudonyme, facilitant ainsi les échanges avec ses amis au sein de l'application, mais aussi de téléverser des informations supplémentaires sur les monuments de manière plus conviviale, incluant des images, des fichiers audio, du texte, et bien plus encore.
 
-<img src="https://user-images.githubusercontent.com/143906787/285714995-764b1e95-369a-48a7-984e-bd39bf5816e3.jpg?">
+<img src="https://user-images.githubusercontent.com/143906787/290873056-d243afa3-b301-40f4-9214-ad0bb74a77bf.jpg?">
 
 3.Changement : 
 
 Lors de l'élaboration des wireframes, nous avons initialement opté pour l'utilisation de Google Maps. Toutefois, afin de garantir le respect des droits d'auteur, nous avons décidé de migrer vers OpenStreetMap pour intégrer des cartes dans notre interface. Cette transition s'aligne parfaitement avec notre engagement envers l'accessibilité, notamment pour les utilisateurs plus âgés, car OpenStreetMap offre une interface conviviale et une expérience de navigation plus intuitive, favorisant ainsi une utilisation aisée par les personnes âgées. En choisissant OpenStreetMap, nous plaçons le confort et la facilité d'utilisation au cœur de notre conception pour offrir une expérience positive à toutes les générations d'utilisateurs.
 
-<img src="https://user-images.githubusercontent.com/143906787/285715056-1dd9f411-1bdd-47c5-ad6b-d87a2cbdfac0.jpg?">
+<img src="https://user-images.githubusercontent.com/143906787/290872812-923699b0-5127-47f7-90d0-1ed7f82028e9.jpg?">
 
 ## Fonctionnalité / Journal de conception
 **Fonctionnalités déjà développées ou entamées :**
