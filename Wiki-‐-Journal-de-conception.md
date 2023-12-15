@@ -7,7 +7,7 @@
 
 2.[Fonctionnalité](https://github.com/celianpth/TimeTravel/wiki/Wiki-2-semaine-11#fonctionnalit%C3%A9)
 
-3.[Utilisation](https://github.com/celianpth/TimeTravel/wiki/Wiki-2-semaine-11#utilisation)
+3.[Test d'utilisabilité ](https://github.com/celianpth/TimeTravel/wiki/Wiki-%E2%80%90-Journal-de-conception#test-dutilisabilit%C3%A9)
 
 ## Évolution du concept d’application
 
